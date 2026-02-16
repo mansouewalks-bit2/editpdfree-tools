@@ -1,0 +1,37 @@
+{
+  "name": "editpdfree-tools",
+  "version": "1.0.0",
+  "description": "Free and open-source command-line PDF manipulation tools. Merge, split, compress, convert, and edit PDF files with ease.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Tests coming soon\" && exit 0"
+  },
+  "keywords": [
+    "pdf",
+    "pdf-tools",
+    "pdf-editor",
+    "pdf-merge",
+    "pdf-split",
+    "pdf-compress",
+    "pdf-convert",
+    "cli",
+    "command-line",
+    "open-source",
+    "free"
+  ],
+  "author": "EditPDFree Team",
+  "license": "MIT",
+  "homepage": "https://www.editpdfree.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/editpdfree/editpdfree-tools"
+  },
+  "bugs": {
+    "url": "https://github.com/editpdfree/editpdfree-tools/issues"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2"
+  }
+}
